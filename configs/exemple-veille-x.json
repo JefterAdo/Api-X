@@ -1,0 +1,26 @@
+{
+  "keywords": [
+    "Mamadou Touré",
+    "Touré Mamadou",
+    "PJGouv"
+  ],
+  "profiles": [],
+  "searchTab": "live",
+  "excludeRetweets": true,
+  "language": "fr",
+  "sortBy": "recent",
+  "maxAgeHours": 48,
+  "excludeWords": [
+    "wa.me",
+    "concours",
+    "promo",
+    "giveaway",
+    "portefeuille magique",
+    "géomancie"
+  ],
+  "maxHashtags": 10,
+  "deduplicateAcrossRuns": true,
+  "workspaceId": "veille-x-prod",
+  "maxTweetsPerTarget": 25,
+  "extractorMode": "auto-hybrid"
+}

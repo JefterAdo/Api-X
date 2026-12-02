@@ -1,0 +1,20 @@
+[
+  {
+    "name": "auth_token",
+    "value": "REMPLACER_PAR_VOTRE_AUTH_TOKEN_X",
+    "domain": ".x.com",
+    "path": "/",
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ct0",
+    "value": "REMPLACER_PAR_VOTRE_CT0_X",
+    "domain": ".x.com",
+    "path": "/",
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

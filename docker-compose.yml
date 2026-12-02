@@ -1,0 +1,21 @@
+services:
+  x-watchdog-api:
+    build: .
+    container_name: x-watchdog-api
+    restart: unless-stopped
+    shm_size: '1gb'
+    ports:
+      - "${PORT:-3002}:3002"
+    env_file:
+      - .env
+    environment:
+      - PORT=3002
+      - DATA_DIR=/app/data
+    volumes:
+      - ./data:/app/data
+      - ./cookies.json:/app/cookies.json:ro
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3002/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

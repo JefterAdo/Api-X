@@ -1,0 +1,24 @@
+{
+  "name": "x-keyword-watchdog",
+  "version": "1.0.0",
+  "description": "API REST auto-hebergee de veille X (Twitter) par mots-cles, operateurs avances et comptes, prete pour n8n et Hermes (interception GraphQL, pool de sessions, detection de bad buzz et deduplication multi-clients).",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "node dist/server.js",
+    "start:cli": "node dist/main.js",
+    "api": "tsx src/server.ts",
+    "dev": "tsx src/main.ts",
+    "build": "tsc",
+    "test": "tsx src/test-run.ts"
+  },
+  "dependencies": {
+    "got-scraping": "^4.1.0",
+    "playwright": "^1.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
